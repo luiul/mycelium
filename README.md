@@ -1,4 +1,10 @@
-# mycelium
+# mycelium (archived — moved into dashkit)
+
+> **This repo is archived.** `mycelium` was merged, with history, into
+> [`github.com/luiul/dashkit`](https://github.com/luiul/dashkit) as the
+> `mycelium` subpackage (`github.com/luiul/dashkit/mycelium`), alongside
+> `trellis` and `loam`. Use that repo going forward; this one no longer
+> receives changes.
 
 A tiny Go library that opens, or focuses if one is already open, an app
 window (VS Code or a Ghostty terminal) on a given filesystem path —
